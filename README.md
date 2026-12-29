@@ -25,7 +25,7 @@ Measured on 128 test images that were not used for training or tuning:
 Requires Python 3.12.
 
 ```
-git clone https://github.com/Morzak19/face-mask-detection.git
+git clone https://github.com/Ahmednawar19/face-mask-detection.git
 cd face-mask-detection
 pip install -r requirements.txt
 streamlit run app.py
